@@ -13,7 +13,7 @@ Source: HUSQVARNA AUTOMOWER® 420/430X/450X OPERATOR’S MANUAL
 
 # Run the HRP robot without wire
 
-- Open the LID
+- Open the LID pressing the STOP button
 - Enter the PIN (by default is 1111).
 - Press "MENU" button once to bring the menu.
 - Now, press and hold "7" and "9" simultaneously until a new item pops up in the menu...typically 2 seconds.
