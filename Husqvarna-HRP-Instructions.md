@@ -39,9 +39,7 @@
 `rosrun am_control key_teleop.py`
 
 
-# ROS topics
-
-- Published topics: 
+# Published topics: 
 
 * /odom                   - position of robot given encoder data 
 
@@ -51,7 +49,7 @@
 
 * /wheel_encoder          - ticks read from the automower
 
-- Subscribed topics:
+# Subscribed topics:
 
 * /cmd_vel            - speed to assign to mower (linear and angular)
 
