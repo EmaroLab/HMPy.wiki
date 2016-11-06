@@ -42,11 +42,17 @@
 # ROS topics
 
 - Published topics: 
+
 /odom                   - position of robot given encoder data 
+
 /loop                   - status of boundary loop sensors
+
 /sensor_status          - status of collision sensors 
+
 /wheel_encoder          - ticks read from the automower
 
 - Subscribed topics:
+
 /cmd_vel            - speed to assign to mower (linear and angular)
+
 /cmd_mode           - mode of control for mower 
