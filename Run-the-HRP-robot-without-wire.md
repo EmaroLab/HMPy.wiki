@@ -1,4 +1,4 @@
-- Start the mower&enter PIN.
+- Start the mower and enter the PIN.
 
 - Press "MENU" button once to bring the menu.
 
