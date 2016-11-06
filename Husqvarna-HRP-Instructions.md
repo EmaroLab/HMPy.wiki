@@ -24,6 +24,13 @@
 
 # How to use ROS with the HRP robot
 
+- Unpack and build the delivered software on the target computer
+- Make sure that the serialPort and i2cbus defined in the launch file (am_driver/launch/automower_hrp_tracking.launch) match those on your target computer.
+- Launch target with roslaunch am_driver automower_hrp_tracking.launch
+- Tell host that ros master is on target by exporting correct ROS_IP, ROS_HOSTNAME and ROS_MASTER_URI
+- Launch keyboard control on host with rosrun am_control keyboard_teleop.py
+
+
 - Connect the USB cable from the robot to the PC
 
 - Activate the USB port communication using the next command:
