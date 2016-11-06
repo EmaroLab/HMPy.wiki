@@ -1,3 +1,5 @@
+# Run the HRP robot without wire
+
 - Start the mower and enter the PIN.
 
 - Press "MENU" button once to bring the menu.
@@ -17,3 +19,17 @@
 - In the menu, press the "START" button.
 
 - Close the LID (i.e. the STOP button needs to be in high position)
+
+# How to use ROS with the HRP robot
+
+Activate the USB port communication using the next command:
+
+`sudo chmod 666 /dev/ttyACM0`
+
+Run the next ROS program to activate the ROS Publishers and Subscribers to control the HPR robot:
+
+`rosrun am_driver am_driver_node`
+
+For teleoperation with the keyboard run the next ROS program:
+
+`rosrun am_control key_teleop.py`
