@@ -1,16 +1,15 @@
 # General information:
-- Turn on: Set the main switch in 1 position
-- Turn off: Set the main switch in 0 position
+- **Turn on the robot**: Set the main switch in 1 position
+- **Turn off the robot**: Set the main switch in 0 position
 
-- Charging the Battery: As soon as the charging station is connected, it is possible to charge the robotic lawnmower. Set the main switch in position 1. Place the robotic lawnmower in the charging station to charge the battery.
+- **Charging the Battery**: As soon as the charging station is connected, it is possible to charge the robotic lawnmower. Set the main switch in position 1. Place the robotic lawnmower in the charging station to charge the battery.
 
-The STOP button on top of the robotic lawnmower is mainly used to stop the mower when it is running. When the STOP button is pressed a hatch opens, behind which there is a control panel. The STOP button remains depressed until the cover is closed again.
+- **STOP Button**: The STOP button on top of the robotic lawnmower is mainly used to stop the mower when it is running. When the STOP button is pressed a hatch opens, behind which there is a control panel. The STOP button remains depressed until the cover is closed again.
+
+**IMPORTANT INFORMATION**:
+Do not lift the robotic lawnmower when it is parked in the charging station. It can damage the charging station and/or the robotic lawnmower. Press STOP and instead  first pull the robotic lawnmower out of the charging station before lifting it.
 
 Source: HUSQVARNA AUTOMOWER® 420/430X/450X OPERATOR’S MANUAL
-
-
-IMPORTANT INFORMATION
-Do not lift the robotic lawnmower when it is parked in the charging station. It can damage the charging station and/or the robotic lawnmower. Press STOP and instead  first pull the robotic lawnmower out of the charging station before lifting it.
 
 # Run the HRP robot without wire
 
