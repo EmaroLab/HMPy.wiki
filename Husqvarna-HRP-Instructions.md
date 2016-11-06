@@ -25,7 +25,7 @@ Source: HUSQVARNA AUTOMOWER® 420/430X/450X OPERATOR’S MANUAL
 - In the menu, press the "START" button.
 - Close the LID (i.e. the STOP button needs to be in high position)
 
-# How to use ROS with the HRP robot using a USB cable.
+# How to use ROS in the HRP robot using a USB cable.
 
 - Unpack and build the delivered HRP package on the target computer
 - Connect the USB cable from the robot to the PC
